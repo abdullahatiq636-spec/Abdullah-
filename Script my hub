@@ -1,0 +1,11 @@
+local DownloadSection = Main:NewSection("Downloads")
+
+DownloadSection:NewButton("Get Xeno Executor", "Opens download link", function()
+    -- This copies the link to your clipboard
+    setclipboard("https://xeno.now")
+    -- This attempt to open it in a browser (works on some executors)
+    if identifyexecutor and identifyexecutor() ~= "Xeno" then
+        -- Some executors use different commands to open URLs
+    end
+    print("Link copied to clipboard!")
+end)
